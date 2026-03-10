@@ -9,7 +9,7 @@ const testimonials = [
   {
     name: 'Ana Rodrigues',
     role: 'Paciente de Cardiologia',
-    text: 'O atendimento no Nova Vida superou todas as minhas expectativas. Os médicos são extremamente atenciosos e as instalações são de primeira classe.',
+    text: 'O atendimento no Nova Vida superou todas as minhas expectativas. Os médicos são extremamente atenciosos e as instalações são de primeira.',
     image: 'https://i.pravatar.cc/150?img=1',
   },
   {
@@ -27,7 +27,7 @@ const testimonials = [
   {
     name: 'Ricardo Mendes',
     role: 'Check-up Executivo',
-    text: 'Fazer o check-up anual aqui é muito prático. Todos os exames são feitos no mesmo local com agilidade e precisão.',
+    text: 'Fazer o check-up anual aqui é muito prático. Todos os exames são feitos no mesmo local com agilidade e precisão. Recomendo muito!',
     image: 'https://i.pravatar.cc/150?img=3',
   },
 ];

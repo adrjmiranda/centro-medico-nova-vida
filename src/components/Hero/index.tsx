@@ -58,7 +58,7 @@ export default function Hero() {
         >
           <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-4/5 md:aspect-square">
             <img
-              src="https://images.unsplash.com/photo-1576091160550-217359f4ecf8?q=80&w=2070&auto=format&fit=crop"
+              src="https://images.unsplash.com/photo-1612349316228-5942a9b489c2?q=80&w=2070&auto=format&fit=crop"
               alt="Médicos sorridentes"
               className="w-full h-full object-cover"
             />
