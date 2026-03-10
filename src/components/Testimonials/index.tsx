@@ -64,7 +64,7 @@ export default function Testimonials() {
                 <div className="text-primary/20 mb-6">
                   <Quote size={40} fill="currentColor" />
                 </div>
-                <p className="text-dark/70 italic mb-8 flex-grow">"{t.text}"</p>
+                <p className="text-dark/70 italic mb-8 grow">"{t.text}"</p>
                 <div className="flex items-center gap-4">
                   <img src={t.image} alt={t.name} className="w-14 h-14 rounded-full object-cover border-2 border-primary/10" />
                   <div>

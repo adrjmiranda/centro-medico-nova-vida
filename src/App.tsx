@@ -48,7 +48,7 @@ function App() {
         </section>
         <Testimonials />
         <section className="py-24 bg-white text-center">
-            <div className="max-w-4xl mx-auto px-6 px-8 py-16 rounded-[3rem] bg-linear-to-br from-primary to-primary-light text-white shadow-2xl relative overflow-hidden">
+            <div className="max-w-4xl mx-auto px-8 py-16 rounded-[3rem] bg-linear-to-br from-primary to-primary-light text-white shadow-2xl relative overflow-hidden">
                 <div className="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2" />
                 <h3 className="text-4xl font-bold mb-6 relative z-10">Pronto para cuidar da sua saúde?</h3>
                 <p className="text-white/80 text-lg mb-10 relative z-10">Agende sua consulta hoje mesmo e descubra um novo padrão de atendimento médico.</p>

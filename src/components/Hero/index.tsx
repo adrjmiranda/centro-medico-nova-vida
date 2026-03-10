@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ChevronRight, ShieldCheck, Users, Calendar } from 'lucide-react';
+import { ChevronRight, ShieldCheck, Calendar } from 'lucide-react';
 
 export default function Hero() {
   return (
@@ -56,7 +56,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="relative"
         >
-          <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/5] md:aspect-square">
+          <div className="relative rounded-3xl overflow-hidden shadow-2xl aspect-4/5 md:aspect-square">
             <img
               src="https://images.unsplash.com/photo-1576091160550-217359f4ecf8?q=80&w=2070&auto=format&fit=crop"
               alt="Médicos sorridentes"
@@ -69,7 +69,7 @@ export default function Hero() {
           <motion.div
             animate={{ y: [0, -10, 0] }}
             transition={{ duration: 3, repeat: Infinity, ease: "easeInOut" }}
-            className="absolute -top-6 -right-6 glass p-4 rounded-2xl shadow-xl flex items-center gap-4 hidden sm:flex"
+            className="absolute -top-6 -right-6 glass p-4 rounded-2xl shadow-xl items-center gap-4 hidden sm:flex"
           >
             <div className="w-12 h-12 bg-green-100 text-green-600 rounded-xl flex items-center justify-center">
               <Calendar size={24} />
